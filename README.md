@@ -57,4 +57,5 @@ its turn in the flood row. Misses report why ("MISS · Reedbed cover −2").
 - `main.ts` — hand-in: copies `game/` + `screenshots/` to `/output` and
   writes `dossier.json` via the vendored make.fun library (deterministic)
 
-MIT licensed. Built for the make.fun best turn-based tactics game bounty.
+MIT licensed. Built for the make.fun
+[best turn-based tactics game bounty](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600).
